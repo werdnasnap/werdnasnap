@@ -1,16 +1,31 @@
-## Hi there 👋
+# Werdna's nap 瓦德納造夢所
 
-<!--
-**werdnasnap/werdnasnap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+用 AI 幫台灣小店和一人工作者省時間：網站、預約系統、試算表、LINE 客服和各種小工具。全程遠端，公開價目。
 
-Here are some ideas to get you started:
+🌐 官網：**[werdnasnap.pages.dev](https://werdnasnap.pages.dev/)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 免費小工具（打開就能用，不用註冊）
+
+| 工具 | 用途 |
+|---|---|
+| [尾牙抽獎大螢幕](https://werdnasnap.pages.dev/weiya-lottery) | 名單貼上就能投影抽獎，中過自動排除，超過 20,010 元的獎品自動標出扣繳稅額 |
+| [交換禮物抽籤](https://werdnasnap.pages.dev/gift-exchange) | 輸入參加的人，一鍵抽出誰送誰，每人一條祕密連結 |
+| [字幕簡轉繁＋台灣用語校正](https://werdnasnap.pages.dev/subtitle-fix) | 剪映 SRT 字幕簡轉繁，順便把「视频、质量」改成「影片、品質」，檔案不上傳 |
+| [綠界金流付款示範](https://werdnasnap.pages.dev/demo-ecpay) | 小店網站串綠界信用卡付款的實際流程（測試環境） |
+
+## 文章
+
+- [用 AI 做好的網站，怎麼讓別人打得開？免費上線 4 步驟](https://werdnasnap.pages.dev/blog/ai-site-go-live)
+- [AI 做好的網站怎麼收錢？綠界、藍新手續費算給你看，還有 Stripe 為什麼申請不了](https://werdnasnap.pages.dev/blog/payment-gateway-small-shop)
+- [尾牙抽到 iPhone 要扣稅嗎？20,010 元門檻、實物獎品怎麼扣，一張表看懂](https://werdnasnap.pages.dev/blog/weiya-prize-tax)
+- [LINE 預約系統要花多少錢？月租、客製與 LINE 訊息費一次算（2026 年 11 月新制）](https://werdnasnap.pages.dev/blog/line-booking-cost)
+- [蝦皮、官網、門市訂單分三份？用 Excel 或 Google 試算表自動合併成一張表](https://werdnasnap.pages.dev/blog/shop-orders-excel)
+- [接案收款被扣 10% 和 2.11%？扣繳與二代健保怎麼算，一個例子看懂](https://werdnasnap.pages.dev/blog/freelance-withholding-nhi)
+- [民宿被 Booking、Agoda 抽 15% 以上？自己的訂房管道值不值得做，算給你看](https://werdnasnap.pages.dev/blog/bnb-ota-commission)
+
+## 找我們
+
+- 作品與價目：[werdnasnap.pages.dev](https://werdnasnap.pages.dev/)
+- 試算表與模板商店：[portaly.cc/werdnasnap](https://portaly.cc/werdnasnap)
+- YouTube：[@werdnasnap](https://www.youtube.com/@werdnasnap)・Threads：[@werdnasnap](https://www.threads.com/@werdnasnap)
+- Email：werdnasnap@gmail.com
