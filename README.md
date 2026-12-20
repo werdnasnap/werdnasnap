@@ -11,6 +11,7 @@
 | [尾牙抽獎大螢幕](https://werdnasnap.pages.dev/weiya-lottery) | 名單貼上就能投影抽獎，中過自動排除，超過 20,010 元的獎品自動標出扣繳稅額 |
 | [交換禮物抽籤](https://werdnasnap.pages.dev/gift-exchange) | 輸入參加的人，一鍵抽出誰送誰，每人一條祕密連結 |
 | [字幕簡轉繁＋台灣用語校正](https://werdnasnap.pages.dev/subtitle-fix) | 剪映 SRT 字幕簡轉繁，順便把「视频、质量」改成「影片、品質」，檔案不上傳 |
+| [電暖器電費試算](https://werdnasnap.pages.dev/heater) | 填瓦數、每天幾小時，立刻算出一個月電費多付多少（台電累進電價） |
 | [2027 雇人成本計算表](https://portaly.cc/werdnasnap/product/MXUved6lFMY9kFF6qY0q) | 最低工資 30,900 起，正職和時薪人員每月真正成本、員工實拿一次算 |
 | [綠界金流付款示範](https://werdnasnap.pages.dev/demo-ecpay) | 小店網站串綠界信用卡付款的實際流程（測試環境） |
 
