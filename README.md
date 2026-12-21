@@ -18,6 +18,7 @@
 
 ## 文章
 
+- [小店庫存快沒了怎麼提醒？Excel／Google 試算表低庫存自動變紅，3 個公式就好](https://werdnasnap.pages.dev/blog/low-stock-alert-excel)
 - [2027 最低工資 30,900：請一個正職店員，老闆每月實際要付多少？](https://werdnasnap.pages.dev/blog/hire-cost-2027)
 - [用 AI 做好的網站，怎麼讓別人打得開？免費上線 4 步驟](https://werdnasnap.pages.dev/blog/ai-site-go-live)
 - [AI 做好的網站怎麼收錢？綠界、藍新手續費算給你看，還有 Stripe 為什麼申請不了](https://werdnasnap.pages.dev/blog/payment-gateway-small-shop)
