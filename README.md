@@ -17,6 +17,8 @@
 | [綠界金流付款示範](https://werdnasnap.pages.dev/demo-ecpay) | 小店網站串綠界信用卡付款的實際流程（測試環境） |
 
 ## 文章
+- [食材成本怎麼算？Excel／Google 試算表配方成本表：算一份成本、成本率，反推售價](https://werdnasnap.pages.dev/blog/food-cost-excel)
+- [客人下單沒看到？Google 試算表記一筆訂單就自動寄通知（Apps Script 免費做法）](https://werdnasnap.pages.dev/blog/sheets-order-email-notify)
 
 - [小店庫存快沒了怎麼提醒？Excel／Google 試算表低庫存自動變紅，3 個公式就好](https://werdnasnap.pages.dev/blog/low-stock-alert-excel)
 - [2027 最低工資 30,900：請一個正職店員，老闆每月實際要付多少？](https://werdnasnap.pages.dev/blog/hire-cost-2027)
